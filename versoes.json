@@ -4,10 +4,10 @@
         "data":  "2026-12-20",
         "notas":  "Nova aba Armazenamento: escaneia o disco e mostra o que ocupa espaço por tipo, pasta e arquivo, com o que dá para liberar (tudo vai para a Lixeira, com confirmação). Ícone próprio do Orbe e instalador (Instalar-Orbe.exe) com atalho na área de trabalho. Prévia do navegador avisa que usa dados de exemplo.",
         "zip":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Orbe-1.1.1.zip",
-        "sha256":  "b21bd59a04bc68d4f9e37a58727b3e3dc22c03083693bbfb42e0aa298341a3d6",
+        "sha256":  "b7218884da86e735288346c6e29cb4ed312e6bb4b8267215fe82f510d54508cd",
         "instalador":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Instalar-Orbe-1.1.1.exe",
-        "instaladorSha256":  "e34fa8588f4d24b5230cf0e4c8bb06907d8925603493920e3903195c2b67f154",
+        "instaladorSha256":  "ce57aed9cd888ea045f0057e8d755943c6e59735be88ba21b3b77ebb4b78fb08",
         "instaladorTamanho":  1120256,
-        "tamanho":  958539
+        "tamanho":  958538
     }
 ]
