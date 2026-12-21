@@ -1,13 +1,29 @@
 [
     {
-        "versao":  "1.1.1",
+        "versao":  "1.1.2",
         "data":  "2026-12-20",
-        "notas":  "Nova aba Armazenamento: escaneia o disco e mostra o que ocupa espaço por tipo, pasta e arquivo, com o que dá para liberar (tudo vai para a Lixeira, com confirmação). Ícone próprio do Orbe e instalador (Instalar-Orbe.exe) com atalho na área de trabalho. Prévia do navegador avisa que usa dados de exemplo.",
-        "zip":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Orbe-1.1.1.zip",
-        "sha256":  "b7218884da86e735288346c6e29cb4ed312e6bb4b8267215fe82f510d54508cd",
-        "instalador":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Instalar-Orbe-1.1.1.exe",
-        "instaladorSha256":  "ce57aed9cd888ea045f0057e8d755943c6e59735be88ba21b3b77ebb4b78fb08",
-        "instaladorTamanho":  1120256,
-        "tamanho":  958538
+        "notas":  "Instalador novo: visual próprio, e instala sozinho o que o Jarvis precisa (Google Chrome, Microsoft Edge e WebView2) quando o PC não tem. Remoção pelo mesmo instalador.",
+        "zip":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Orbe-1.1.2.zip",
+        "sha256":  "a14ff3aeecdd207138a65984747c12d914b677924a7f2f4f094b09c16b0c6108",
+        "instalador":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Instalar-Orbe-1.1.2.exe",
+        "instaladorSha256":  "3c329b966b66ff7307d66f15ea2c41269cc7d7d3ae388c5f91cb3dd78c90dfdc",
+        "instaladorTamanho":  1143296,
+        "tamanho":  958545
+    },
+    {
+        "value":  [
+                      {
+                          "versao":  "1.1.1",
+                          "data":  "2026-12-20",
+                          "notas":  "Nova aba Armazenamento: escaneia o disco e mostra o que ocupa espaço por tipo, pasta e arquivo, com o que dá para liberar (tudo vai para a Lixeira, com confirmação). Ícone próprio do Orbe e instalador (Instalar-Orbe.exe) com atalho na área de trabalho. Prévia do navegador avisa que usa dados de exemplo.",
+                          "zip":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Orbe-1.1.1.zip",
+                          "sha256":  "b7218884da86e735288346c6e29cb4ed312e6bb4b8267215fe82f510d54508cd",
+                          "instalador":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Instalar-Orbe-1.1.1.exe",
+                          "instaladorSha256":  "ce57aed9cd888ea045f0057e8d755943c6e59735be88ba21b3b77ebb4b78fb08",
+                          "instaladorTamanho":  1120256,
+                          "tamanho":  958538
+                      }
+                  ],
+        "Count":  1
     }
 ]
