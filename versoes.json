@@ -1,0 +1,10 @@
+[
+    {
+        "versao":  "1.1.0",
+        "data":  "2026-12-20",
+        "notas":  "Dock arrastável e barra configurável, Jarvis entende frases soltas e mais comandos, atualização de dentro do app.",
+        "zip":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Orbe-1.1.0.zip",
+        "sha256":  "0c18ec576ee2c03ed9c1933c254912d3f50b8e71284da78e0bffca35ca468182",
+        "tamanho":  1092968
+    }
+]
