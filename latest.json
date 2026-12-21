@@ -1,8 +1,11 @@
 {
-    "versao":  "1.1.0",
+    "versao":  "1.1.1",
     "data":  "2026-12-20",
-    "notas":  "Dock arrastável e barra configurável, Jarvis entende frases soltas e mais comandos, atualização de dentro do app.",
-    "zip":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Orbe-1.1.0.zip",
-    "sha256":  "83af6db0cd5dca097dab2f405589db5a47d2fdab714d3c81135f6882f1654cf4",
-    "tamanho":  910395
+    "notas":  "Nova aba Armazenamento: escaneia o disco e mostra o que ocupa espaço por tipo, pasta e arquivo, com o que dá para liberar (tudo vai para a Lixeira, com confirmação). Ícone próprio do Orbe e instalador (Instalar-Orbe.exe) com atalho na área de trabalho. Prévia do navegador avisa que usa dados de exemplo.",
+    "zip":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Orbe-1.1.1.zip",
+    "sha256":  "b21bd59a04bc68d4f9e37a58727b3e3dc22c03083693bbfb42e0aa298341a3d6",
+    "instalador":  "https://github.com/EduardoDosSantosSaraiva/orbe-releases/raw/main/Instalar-Orbe-1.1.1.exe",
+    "instaladorSha256":  "e34fa8588f4d24b5230cf0e4c8bb06907d8925603493920e3903195c2b67f154",
+    "instaladorTamanho":  1120256,
+    "tamanho":  958539
 }
